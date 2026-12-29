@@ -1,5 +1,6 @@
 package com.example.micamnatural
 
+import android.graphics.SurfaceTexture
 import android.Manifest
 import android.app.Activity
 import android.content.ContentValues
